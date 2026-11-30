@@ -1,0 +1,11 @@
+<h1>Categories</h1>
+
+@if (categories$ | async; as categories) {
+  @for (category of categories; track category) {
+    <article class="category-card">
+      <h2>{{ category }}</h2>
+    </article>
+  }
+} @else {
+  <p role="status">Loading categories...</p>
+}

@@ -1,1 +1,21 @@
-/* You can add global styles to this file, and also import other style files */
+.navbar {
+  display: flex;
+  gap: 16px;
+  padding: 12px;
+  background-color: #eee;
+}
+
+.navbar a {
+  color: #333;
+  text-decoration: none;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  text-decoration: underline;
+}
+
+.navbar a.active {
+ color:rgb(200, 78, 202);
+  font-weight: bold;
+}
