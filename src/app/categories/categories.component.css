@@ -1,0 +1,9 @@
+.category-card {
+  border: 1px solid #ccc;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.category-card h2 {
+  margin: 0;
+}
